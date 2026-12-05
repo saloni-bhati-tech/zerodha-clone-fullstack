@@ -4,29 +4,26 @@ A full-stack stock trading dashboard inspired by modern online trading platforms
 
 ## Features
 
-- Interactive stock watchlist.
-- Stock buy order interface.
-- Backend API for submitting buy orders.
-- Order history retrieved from the database.
-- Holdings and positions data retrieval.
-- MongoDB Atlas database integration.
-- React-based dashboard interface.
+- Interactive stock watchlist
+- Buy order interface
+- Backend API for submitting buy orders
+- Order history retrieved from MongoDB
+- Holdings and positions data retrieval
+- MongoDB Atlas integration
+- React-based dashboard
 
-## Tech Stack
+## Technology Stack
 
-**Frontend:** React.js, JavaScript, HTML, CSS
-
-**Backend:** Node.js, Express.js
-
-**Database:** MongoDB Atlas, Mongoose
-
-**API Integration:** REST APIs, Axios
+- **Frontend:** React.js, JavaScript, HTML, CSS
+- **Backend:** Node.js, Express.js
+- **Database:** MongoDB Atlas, Mongoose
+- **API Integration:** REST APIs, Axios
 
 ## Project Structure
 
-- `frontend/` – Frontend application files.
-- `dashboard/` – React trading dashboard.
-- `backend/` – Express server, API routes, and database models.
+- `frontend/` – Frontend application files
+- `dashboard/` – React trading dashboard
+- `backend/` – Express server, API routes, and database models
 
 ## How to Run Locally
 
@@ -44,7 +41,7 @@ cd backend
 npm install
 ```
 
-Create a `.env` file inside the backend folder and configure your MongoDB connection string:
+Create a `.env` file inside the backend directory:
 
 ```env
 MONGO_URL=your_mongodb_connection_string
@@ -66,15 +63,15 @@ npm install
 npm start
 ```
 
-The dashboard will run locally at `http://localhost:3000`.
+Open `http://localhost:3000` in your browser.
 
 ## Learning Outcomes
 
-- Understanding frontend and backend integration.
-- Building and consuming REST APIs.
-- Connecting a Node.js application with MongoDB Atlas.
-- Handling and storing buy-order information.
-- Displaying database records dynamically in a React application.
+- Frontend and backend integration
+- REST API development and consumption
+- MongoDB Atlas connectivity
+- Order submission and data persistence
+- Dynamic data retrieval in React
 
 ## Note
 
